@@ -31,11 +31,4 @@ Offers:
 
 ***
 
-It started as a standalone project, but now it is inserted in a larger project, called [SIACUA](http://siacua.web.ua.pt/), here a group of teachers and professors at [Aveiro University](https://www.ua.pt/) intend to create an autonomous learning ecosystem with video-classes, exercises and theorical content.
-
-***
-
-Author: Pedro Martins
-version: 0.1.3
-
-***
+It started as a standalone project, but now it is inserted in a larger project, called [SIACUA](http://siacua.web.ua.pt/), here a group of teachers and professors at [Aveiro University](https://www.ua.pt/) intend to create an autonomous learning ecosystem with video-classes, exercises and theoretical content.
